@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 
-body {
+body { /* se cambia el color al fondo*/
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background: linear-gradient(135deg, #0a0e27 0%, #1a1a3e 100%);
     min-height: 100vh;
@@ -88,16 +88,16 @@ body:has(#back:target) .credential-card:first-child {
     background: linear-gradient(145deg, #f8a6e6 0%, #f7a7a7 100%);
 }
 
-/* Header frente */
+/* Header frente */  /*se cambia el color del encabezado de enfrente*/
 .header {
-    background: linear-gradient(135deg, #bf91fc 0%, #000000 100%);
-    color: rgb(17, 16, 16);
+    background: linear-gradient(135deg, #bf91fc 0%, #000000 100%); 
+    color: rgb(17, 16, 16); 
     text-align: center;
     padding: 20px 15px 15px;
     border-bottom: 3px solid #0c0c0c;
 }
 
-.school-logo {
+.school-logo { /* cambie el color del marco del logo de la escuela*/
     width: 60px;
     height: 60px;
     object-fit: contain;
@@ -129,7 +129,7 @@ body:has(#back:target) .credential-card:first-child {
     z-index: 2;
 }
 
-.student-photo img {
+.student-photo img { /* cambie los marcos de la foto del estudiante*/
     width: 110px;
     height: 110px;
     object-fit: cover;
@@ -168,7 +168,7 @@ body:has(#back:target) .credential-card:first-child {
     font-weight: 500;
 }
 
-/* Botón girar */
+/* Botón girar */ /* se cambia el color al boton*/
 .flip-btn {
     display: block;
     text-align: center;
@@ -196,7 +196,7 @@ body:has(#back:target) .credential-card:first-child {
     transform: translateY(0);
 }
 
-/* REVERSO estilos */
+/* REVERSO estilos */ /* se cambia el color del encabezado de atras*/
 .back-header {
     background: linear-gradient(135deg, #000000 0%, #001f3f 100%);
     color: white;
@@ -275,7 +275,7 @@ body:has(#back:target) .credential-card:first-child {
     font-weight: bold;
 }
 
-.back-flip-btn {
+.back-flip-btn { /* se cambia el color al boton de reversa a la parte de enfrente*/
     background: linear-gradient(135deg, #000000, #001f3f);
     margin-top: 5px;
 }
